@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">Inventario Familia de Familias</string>
+
+    <!-- Comunes -->
+    <string name="navigate_back">Volver</string>
+    <string name="foundation_name">Fundación Familia de Familias</string>
+
+    <!-- Inicio de sesión -->
+    <string name="login_title">Iniciar sesión</string>
+    <string name="login_username_label">Usuario</string>
+    <string name="login_password_label">Contraseña</string>
+    <string name="login_show_password">Mostrar contraseña</string>
+    <string name="login_hide_password">Ocultar contraseña</string>
+    <string name="login_button">Ingresar</string>
+    <string name="login_in_progress">Verificando credenciales…</string>
+    <string name="login_error_username_required">Ingresa tu usuario.</string>
+    <string name="login_error_password_required">Ingresa tu contraseña.</string>
+    <string name="login_error_invalid_credentials">Usuario o contraseña incorrectos.</string>
+    <string name="login_test_account_admin">Administrador: admin / inventario2026</string>
+    <string name="login_test_account_volunteer">Voluntario: voluntario / familia2026</string>
+
+    <!-- Menú principal -->
+    <string name="menu_title">Menú principal</string>
+    <string name="menu_welcome">Bienvenido/a, %1$s</string>
+    <string name="menu_register_asset">Registrar bien donado</string>
+    <string name="menu_view_inventory">Ver inventario</string>
+    <string name="menu_log_out">Cerrar sesión</string>
+
+    <!-- Registro de bienes -->
+    <string name="registration_title">Registrar bien</string>
+    <string name="registration_name_label">Nombre del bien *</string>
+    <string name="registration_category_label">Categoría *</string>
+    <string name="registration_category_placeholder">Selecciona una categoría</string>
+    <string name="registration_quantity_label">Cantidad (unidades) *</string>
+    <string name="registration_condition_label">Estado del bien *</string>
+    <string name="registration_donor_label">Donante (opcional)</string>
+    <string name="registration_required_hint">* Campos obligatorios</string>
+    <string name="registration_save_button">Guardar bien</string>
+    <string name="registration_clear_button">Limpiar formulario</string>
+    <string name="registration_success_message">Bien \"%1$s\" registrado correctamente.</string>
+    <string name="registration_character_counter">%1$d/%2$d</string>
+
+    <!-- Errores de validación del formulario -->
+    <string name="error_name_required">El nombre es obligatorio.</string>
+    <string name="error_name_too_short">El nombre debe tener al menos %1$d caracteres.</string>
+    <string name="error_name_too_long">El nombre no puede superar %1$d caracteres.</string>
+    <string name="error_category_required">Selecciona una categoría.</string>
+    <string name="error_quantity_required">La cantidad es obligatoria.</string>
+    <string name="error_quantity_not_a_number">La cantidad debe ser un número entero.</string>
+    <string name="error_quantity_out_of_range">La cantidad debe estar entre %1$d y %2$d.</string>
+    <string name="error_condition_required">Selecciona el estado del bien.</string>
+    <string name="error_donor_name_too_long">El nombre del donante no puede superar %1$d caracteres.</string>
+
+    <!-- Listado de inventario -->
+    <string name="inventory_title">Inventario de bienes</string>
+    <string name="inventory_summary">Registros: %1$d · Unidades totales: %2$d</string>
+    <string name="inventory_empty">Aún no hay bienes registrados.</string>
+    <plurals name="inventory_item_detail">
+        <item quantity="one">%1$s · %2$d unidad · %3$s</item>
+        <item quantity="other">%1$s · %2$d unidades · %3$s</item>
+    </plurals>
+    <string name="inventory_item_donor">Donante: %1$s</string>
+    <string name="inventory_item_anonymous_donor">Donante: anónimo</string>
+    <string name="inventory_item_registered_at">Registrado: %1$s</string>
+
+    <!-- Categorías -->
+    <string name="category_food">Alimentos</string>
+    <string name="category_clothing">Ropa y calzado</string>
+    <string name="category_medicine">Medicinas</string>
+    <string name="category_hygiene">Higiene personal</string>
+    <string name="category_school_supplies">Útiles escolares</string>
+    <string name="category_furniture">Muebles</string>
+    <string name="category_appliances">Electrodomésticos</string>
+    <string name="category_other">Otros</string>
+
+    <!-- Estado del bien -->
+    <string name="condition_new">Nuevo</string>
+    <string name="condition_used_good">Usado en buen estado</string>
+    <string name="condition_used_fair">Usado en estado regular</string>
+</resources>
